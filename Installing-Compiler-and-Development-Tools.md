@@ -9,6 +9,7 @@ We provide an update site for an Eclipse plug-in comprising editors and built-in
 **Installing in Eclipse**
 + In Eclipse click on Help > Install New Software ...
 + In the Install dialog click on the Add... button on the right
+
 + Copy the update site URL (preferably the release version) to the location field and give a useful name to the name field, e.g., instrumentation language. Finally, press Ok
 + Select the Kieker IRL SDK Feature for the record language
 + And complete the installation
