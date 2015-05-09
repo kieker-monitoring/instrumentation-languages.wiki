@@ -3,7 +3,7 @@ Model-driven instrumentation allows you to specify instrumentation for a softwar
 ## Instrumentation Record Language
 
 + User Documentation
-  + [Installing in Eclipse]()
+  + [Installing in Eclipse](Installing-Compiler-and-Development-Tools)
   + Activating
   + Writing your own records
   + Importing records from jars
