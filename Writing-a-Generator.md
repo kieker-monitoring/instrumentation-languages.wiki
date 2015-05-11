@@ -92,6 +92,8 @@ interface IModelTypeToTargetTypeExtensions {
 
 The first function returns the correct primitive target type for a specific source type and the second is used for boxing types. If your target language has no corresponding boxing types, then the second method can stay unimplemented. Please add a corresponding `throw new UnsupportedOperationException()` in the method body with a proper message.
 
+**Note:** In future, the type mapping interface will be improved and return the correct target type for a given source type including arrays and imported properties.
+
 ## Implement the generators
 
 We encourage to first create an example with most features used in your language and then use that example as starting template in the `createContent` method. You may consult the other languages generators for more detail.
