@@ -13,7 +13,7 @@ Model-driven instrumentation allows you to specify instrumentation for a softwar
   + [Writing your own generator](Writing-a-Generator)
   + Generators
     + Java records
-    + Java Factory
+    + Java factory
     + C records
     + Perl records
 
