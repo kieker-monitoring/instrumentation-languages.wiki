@@ -69,3 +69,17 @@ As Kieker and the IRL support different technologies and languages, this entity 
        string session = "<no session">
     }
 
+The last two entities show how entities can inherit from both parent (super) types and templates. And how to specify multiple templates. The language also supports an import declaration similar to Java and Xtend, which allows to distribute types in different packages.
+
+    package org.example
+    
+    import org.example.calls.EntryCall
+
+    entity EJBEntryCall : EntryCall {
+       string operationSignature = "<no operation>"
+       string componentSignature = "<no component>"
+       string session = "<no session">
+    }
+
+In the last example, the `EntryCall` is imported from another file.
+    
