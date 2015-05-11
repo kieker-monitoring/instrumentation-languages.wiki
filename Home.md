@@ -4,13 +4,13 @@ Model-driven instrumentation allows you to specify instrumentation for a softwar
 
 + User Documentation
   + [Installing in Eclipse](Installing-Compiler-and-Development-Tools)
-  + Activating
-  + Writing your own records
-  + Importing records from jars
+  + [Activating](Activating-IRL-Code-Generation)
+  + [Writing your own records](Specifying-Records)
+  + [Importing records from jars](Extend-Records-in-JAR-File)
 + Developer Documentation
-  + Grammar overview
-  + Semantics
-  + Writing your own generator
+  + [Grammar overview](Grammar-Overview)
+  + [Semantics](Semantics)
+  + [Writing your own generator](Writing-a-Generator)
   + Generators
     + Java records
     + Java Factory
