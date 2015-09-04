@@ -23,6 +23,7 @@ We are encouraged to synchronize the publication of new versions of the IRL clos
 + Commit and push changes to the release branch. Use a meaningful commit message.
 
 > git commit -a
+
 > git push
 
 + Run the Kieker-IRL-Release project
