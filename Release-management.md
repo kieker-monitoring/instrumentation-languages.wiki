@@ -4,7 +4,13 @@ We are encouraged to synchronize the publication of new versions of the IRL clos
 **Release process**
 + Fix issues relevant for the next Kieker release
 + Two week prior to the Kieker release, create a release branch $BRANCH, e.g., 'rel-1.1.0'
-+ Push the release branch: git push origin $BRANCH
+
+> git checkout -b $BRANCH
+
++ Push the release branch
+
+> git push origin $BRANCH
+
 + Change in the Jenkins build project Kieker-IRL-Release the 'Branches to build' to the new release 'origin/$BRANCH', e.g., 'origin/rel-1.1.0'
 + Update all files in the branch which define the new release verion, including pom.xml and plugin.*
 + Run the Kieker-IRL-Release project
