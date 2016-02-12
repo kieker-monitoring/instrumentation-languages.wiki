@@ -5,7 +5,7 @@ Lets start to define a simple entity. We want to define an entity to collect ent
     package org.example.entry
     
     entity EntryCall {
-       string session = "<no session">
+       string session = "<no session>"
        long entryTime
        long exitTime
        string operationSignature = "<no operation>"
@@ -49,7 +49,7 @@ As Kieker and the IRL support different technologies and languages, this entity 
     entity EJBEntryCall : EntryCall {
        string operationSignature = "<no operation>"
        string componentSignature = "<no component>"
-       string session = "<no session">
+       string session = "<no session>"
     }
 
     entity RPCEntityCall : EntryCall {
@@ -66,7 +66,7 @@ As Kieker and the IRL support different technologies and languages, this entity 
     entity WebService : EntryCall, GenoLocation {
        string operationSignature = "<no operation>"
        string componentSignature = "<no component>"
-       string session = "<no session">
+       string session = "<no session>"
     }
 
 The last two entities show how entities can inherit from both parent (super) types and templates. And how to specify multiple templates. The language also supports an import declaration similar to Java and Xtend, which allows to distribute types in different packages.
@@ -78,7 +78,7 @@ The last two entities show how entities can inherit from both parent (super) typ
     entity EJBEntryCall : EntryCall {
        string operationSignature = "<no operation>"
        string componentSignature = "<no component>"
-       string session = "<no session">
+       string session = "<no session>"
     }
 
 In the last example, the `EntryCall` is imported from another file.
