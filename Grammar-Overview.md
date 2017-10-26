@@ -1,4 +1,4 @@
-The grammar can be divided in largely five sections header, service and root, data types, literals, and tokens.
+The grammar can be divided in five sections header, service and root, data types, literals, and tokens.
 
 ## Header
 
@@ -39,7 +39,7 @@ Package:
 
 The Kieker IRL has a rich type system including base types, complex types, and model types which allow to extend complex types in groups.
 
-### Initial typing infrastructure
+### Initial Typing Infrastructure
 
 The following two rules are used to create metamodel classes for the base type. Complex types are event/entity types which can be instantiated and template types which can be used to compose types. Base types are the atomic types, like int, short, string etc.
 
@@ -53,7 +53,7 @@ BaseType:
 ;
 ```
 
-## Model Types
+### Model Types
 
 A `ModelType' is essential a collection of `ComplexType's. They are defined by specifying a sequence of complex types, i.e., `EventType', `TemplateType', and `ModelSubType'. As `ModelSubType's are also `ComplexType's, they allow to extend previously extended `ModelType's.
 
@@ -81,7 +81,7 @@ ModelSubType:
 ;
 ```
 
-## Entities and Templates
+### Events and Templates
 
 The IRL has two major structured types called entities and templates. They are realized by the two rules `EventType' and `TemplateType'. In addition, the `ModelSubType' is also a complex type. 
 
@@ -118,6 +118,7 @@ EventType:
 	'}')?
 ;
 ```
+## Properties and Constants
 
 In both types, constants can be defined which assign a name to a value.
 
