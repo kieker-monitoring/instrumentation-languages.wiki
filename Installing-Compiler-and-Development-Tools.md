@@ -3,7 +3,7 @@ We provide an update site for an Eclipse plug-in comprising editors and built-in
 **Resources**
 + [Command line compiler (release)](http://build.se.informatik.uni-kiel.de/jenkins/view/Kieker/job/Kieker-IRL-Release/lastSuccessfulBuild/artifact/irl-compiler.tar.gz)
 + [Command line compiler (nightly)](http://build.se.informatik.uni-kiel.de/jenkins/view/Kieker/job/Kieker-Instrumentation-Record-Language/lastSuccessfulBuild/artifact/irl-compiler.tar.gz)
-+ [Eclipse update site (release 1.1)](http://build.se.informatik.uni-kiel.de/eus/mdm/release/1.2/)
++ [Eclipse update site (release 1.2)](http://build.se.informatik.uni-kiel.de/eus/mdm/release/1.2/)
 + [Eclipse update site (nightly)](http://build.se.informatik.uni-kiel.de/eus/mdm/snapshot/)
 
 **Installing in Eclipse**
