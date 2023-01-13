@@ -5,6 +5,7 @@ We provide an update site for an Eclipse plug-in comprising editors and built-in
 + [Command line compiler (nightly)](https://build.se.informatik.uni-kiel.de/jenkins/view/Kieker/job/Kieker-Development-Tools/lastSuccessfulBuild/artifact/irl-compiler.tar.gz)
 + [Eclipse update site (release 1.2)](https://maui.se.informatik.uni-kiel.de/repo/kdt/release/1.2/)
 + [Eclipse update site (nightly)](https://maui.se.informatik.uni-kiel.de/repo/kdt/snapshot/)
++ [Kieker Documentation on IRL](https://kieker-monitoring.readthedocs.io/en/latest/kieker-tools/IRL-Tool.html)
 
 **Installing in Eclipse**
 + In Eclipse click on Help > Install New Software ...
