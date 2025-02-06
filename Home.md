@@ -24,3 +24,11 @@ Model-driven instrumentation allows you to specify instrumentation for a softwar
   + Grammar overview
   + Semantics
   + Writing your own generator
+
+## Kieker Architecture Visualization
+
++ Diagram types
+  + Assembly Diagram
+  + Deployment Diagram
+
+Both supports showing operations and data storage, like common blocks in Fortran, global variables or databases.
